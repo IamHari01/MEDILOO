@@ -146,10 +146,6 @@ MEDILOO/
 
 ---
 
-## 👨‍💻 Interview Explanations (Cheat Sheet)
-
-If presenting this project in an interview, be prepared to explain:
-1.  **Why PubMedBERT?** Unlike general-purpose embeddings (like OpenAI's text-embedding-ada-002), PubMedBERT is pre-trained specifically on medical literature, capturing complex medical terminology far better.
-2.  **Why Qdrant?** Qdrant is a high-performance vector DB. Running it locally in disk-storage mode allows for quick prototyping without docker/cloud dependencies.
-3.  **Why Groq?** Groq’s LPU (Language Processing Unit) offers incredibly low latency (often 200+ tokens/sec), making the chatbot experience feel native and instant.
-4.  **Why LCEL (LangChain Expression Language)?** LCEL (`prompt | llm | parser`) makes it very easy to chain components, handles streaming natively, and simplifies debugging compared to legacy LangChain classes.
+<div align="center">
+    Copyrights Reserved @ IamHari01
+</div>
